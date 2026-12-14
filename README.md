@@ -1,4 +1,4 @@
-# 🔬 Multi-Agent Research System
+# 🔬 NexaResearch-AI
 
 An automated research pipeline powered by local LLMs (via [Ollama](https://ollama.com)), LangChain/LangGraph agents, and Tavily web search — with a Streamlit UI. Give it a topic, and it will search the web, scrape the most relevant source, write a structured report, and critique its own output.
 
